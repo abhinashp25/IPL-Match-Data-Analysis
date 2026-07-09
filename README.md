@@ -155,6 +155,11 @@ This project successfully performs Exploratory Data Analysis on IPL datasets to 
 
 ---
 
+## 📷 Project Preview
+
+![Highest Team Score](highest_team_scores_graph.png)
+
+
 # 👨‍💻 Author
 
 **Abhinash Pradhan**
