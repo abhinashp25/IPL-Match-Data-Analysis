@@ -115,7 +115,7 @@ IPL-Match-Data-Analysis/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/IPL-Match-Data-Analysis.git
+git clone https://github.com/abhinashp25/IPL-Match-Data-Analysis.git
 ```
 
 ### Install dependencies
